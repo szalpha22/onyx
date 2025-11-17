@@ -1,0 +1,105 @@
+# 🧠 Prompt: ClipHub Client Dashboard System (PostgreSQL + Existing Theme)
+
+You are to extend the existing **ClipHub platform** by creating a **Client Dashboard System** that integrates seamlessly with the current bot and website setup.
+
+---
+
+## 🎯 Core Objective
+Build a **secure web dashboard for ClipHub clients** where they can:
+- Log in with credentials created by an admin.
+- View and manage their assigned campaigns.
+- Track submissions, analytics, and performance stats.
+- Export reports and submission data.
+- Communicate directly with ClipHub support (optional).
+
+---
+
+## 🎨 UI & Theme Instructions
+- ⚠️ **Keep the current ClipHub website theme exactly as it is.**
+- Use the same color palette, layout, typography, and card/button styles.
+- The theme must follow the existing **red (#ff3b30)** and **black (#0d0d0d)** color scheme.
+- Include the **ClipHub red & black logo** on the top-left corner of the dashboard.
+
+---
+
+## 🔐 Authentication System
+- Clients **log in with a username and password**.
+- Admins can **create, edit, or delete client accounts** from the Admin Panel.
+- Admins can assign one or multiple campaigns per client.
+- Use **bcrypt** for password hashing.
+- Use **JWT (JSON Web Tokens)** or session-based auth for login sessions.
+- Include **password reset** and **account deactivation** features.
+
+---
+
+## 📊 Client Dashboard Features
+
+Each logged-in client should have a professional, minimal dashboard with the following tabs:
+
+### **1. Overview**
+- Total Views  
+- Verified Views  
+- Active Campaigns  
+- Campaign Duration  
+- Total Budget  
+- Total Spent  
+- Average CPM (Cost per 1k Views)
+
+### **2. Submissions**
+- Show all content submissions from creators.
+- Include: Creator Username, Platform, Views, Engagement, Date, and Status.
+- Add filters (by campaign, date, platform).
+- Allow **CSV and XLSX export** of submissions.
+
+### **3. Analytics**
+- Include visual charts (using **Recharts** or **Chart.js**):
+  - Daily Views  
+  - Platform Performance Breakdown (Instagram, TikTok, X)  
+  - Top Performing Creators  
+- Add date range and platform filters.
+
+### **4. Reports / Export**
+- Clients can export:
+  - Campaign analytics
+  - Submission data
+  - Payment/invoice summaries
+- Optional: **Generate PDF Report** button.
+
+### **5. Support / Messages (Optional)**
+- Simple inbox for client-admin messaging.
+- Optionally connect to a **Discord webhook** for notifications.
+
+---
+
+## 🧩 Admin Panel Updates
+Enhance the existing **admin panel** with tools to manage client accounts and campaigns:
+- Create / Edit / Delete **client accounts**
+- Assign one or multiple campaigns per client
+- View any client’s dashboard (“View As Client” mode)
+- Reset passwords
+- Deactivate or delete accounts
+- Manage or remove campaigns
+
+---
+
+## ⚙️ Technical Requirements
+
+- **Backend:** Node.js (Express)
+- **Frontend:** React + TailwindCSS (must keep current theme)
+- **Database:** PostgreSQL 
+  - Add new tables for:
+    - Clients
+    - Sessions
+    - Campaign Assignments
+    - Client Analytics Cache (optional)
+- **ORM:** Sequelize or Prisma (preferred for PostgreSQL)
+- **Security:**
+  - bcrypt for hashing passwords
+  - JWT for session tokens
+  - Input validation using Zod or Joi
+- **Charts:** Recharts or Chart.js
+- **Export:** exceljs / jsPDF for XLSX + PDF generation
+
+---
+
+

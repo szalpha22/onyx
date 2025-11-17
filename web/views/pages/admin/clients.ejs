@@ -1,0 +1,313 @@
+<%- include('../../partials/header', { user }) %>
+
+<div class="min-h-screen bg-black py-8">
+  <div class="container mx-auto px-4 md:px-6">
+    <!-- Header -->
+    <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-8">
+      <div>
+        <h1 class="text-4xl font-black mb-2 gold-text">Client Management</h1>
+        <p class="text-gray-400">Manage client accounts and campaign assignments</p>
+      </div>
+      <button onclick="showCreateClientModal()" class="mt-4 md:mt-0 px-6 py-3 gold-gradient text-black font-bold rounded-lg btn-gold">
+        ➕ Create New Client
+      </button>
+    </div>
+
+    <!-- Clients Table -->
+    <div class="glass-card rounded-2xl p-6 overflow-x-auto">
+      <table class="w-full text-left">
+        <thead>
+          <tr class="border-b border-gray-700">
+            <th class="pb-4 text-gray-400 font-medium">Username</th>
+            <th class="pb-4 text-gray-400 font-medium">Email</th>
+            <th class="pb-4 text-gray-400 font-medium">Company</th>
+            <th class="pb-4 text-gray-400 font-medium">Campaigns</th>
+            <th class="pb-4 text-gray-400 font-medium">Status</th>
+            <th class="pb-4 text-gray-400 font-medium">Last Login</th>
+            <th class="pb-4 text-gray-400 font-medium">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% clients.forEach(client => { %>
+          <tr class="border-b border-gray-800">
+            <td class="py-4 text-white font-medium"><%= client.username %></td>
+            <td class="py-4 text-gray-300"><%= client.email %></td>
+            <td class="py-4 text-gray-300"><%= client.company_name || '-' %></td>
+            <td class="py-4 text-gray-300"><%= client.campaign_count %> assigned</td>
+            <td class="py-4">
+              <% if (client.active === 1) { %>
+                <span class="px-3 py-1 bg-green-900/30 text-green-400 rounded-full text-sm">Active</span>
+              <% } else { %>
+                <span class="px-3 py-1 bg-red-900/30 text-red-400 rounded-full text-sm">Inactive</span>
+              <% } %>
+            </td>
+            <td class="py-4 text-gray-300">
+              <%= client.last_login ? new Date(client.last_login).toLocaleDateString() : 'Never' %>
+            </td>
+            <td class="py-4">
+              <div class="flex gap-2">
+                <button onclick="editClient(<%= client.id %>)" class="px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white rounded text-sm">Edit</button>
+                <button onclick="manageCampaigns(<%= client.id %>)" class="px-3 py-1 bg-purple-600 hover:bg-purple-700 text-white rounded text-sm">Campaigns</button>
+                <button onclick="resetPassword(<%= client.id %>)" class="px-3 py-1 bg-yellow-600 hover:bg-yellow-700 text-white rounded text-sm">Reset PW</button>
+                <button onclick="deleteClient(<%= client.id %>)" class="px-3 py-1 bg-red-600 hover:bg-red-700 text-white rounded text-sm">Delete</button>
+              </div>
+            </td>
+          </tr>
+          <% }) %>
+        </tbody>
+      </table>
+      
+      <% if (clients.length === 0) { %>
+      <div class="text-center py-12 text-gray-500">
+        No clients created yet. Click "Create New Client" to get started.
+      </div>
+      <% } %>
+    </div>
+  </div>
+</div>
+
+<!-- Create Client Modal -->
+<div id="createClientModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50">
+  <div class="glass-card rounded-2xl p-8 max-w-md w-full mx-4">
+    <h2 class="text-2xl font-bold gold-text mb-4">Create New Client</h2>
+    <form id="createClientForm" class="space-y-4">
+      <div>
+        <label class="block text-gray-300 mb-2">Username</label>
+        <input type="text" name="username" required class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div>
+        <label class="block text-gray-300 mb-2">Email</label>
+        <input type="email" name="email" required class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div>
+        <label class="block text-gray-300 mb-2">Password</label>
+        <input type="password" name="password" required class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div>
+        <label class="block text-gray-300 mb-2">Company Name (Optional)</label>
+        <input type="text" name="company_name" class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div class="flex gap-2">
+        <button type="submit" class="flex-1 px-4 py-2 gold-gradient text-black font-bold rounded-lg btn-gold">Create</button>
+        <button type="button" onclick="hideCreateClientModal()" class="flex-1 px-4 py-2 bg-gray-700 text-white rounded-lg">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Edit Client Modal -->
+<div id="editClientModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50">
+  <div class="glass-card rounded-2xl p-8 max-w-md w-full mx-4">
+    <h2 class="text-2xl font-bold gold-text mb-4">Edit Client</h2>
+    <form id="editClientForm" class="space-y-4">
+      <div>
+        <label class="block text-gray-300 mb-2">Username</label>
+        <input type="text" id="editUsername" required class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div>
+        <label class="block text-gray-300 mb-2">Email</label>
+        <input type="email" id="editEmail" required class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div>
+        <label class="block text-gray-300 mb-2">Company Name (Optional)</label>
+        <input type="text" id="editCompanyName" class="w-full px-4 py-2 bg-gray-800 text-white rounded-lg border border-gray-700">
+      </div>
+      <div>
+        <label class="flex items-center gap-2 cursor-pointer">
+          <input type="checkbox" id="editActive" class="w-5 h-5 text-red-600 bg-gray-700 border-gray-600 rounded">
+          <span class="text-gray-300">Active</span>
+        </label>
+      </div>
+      <div class="flex gap-2">
+        <button type="submit" class="flex-1 px-4 py-2 gold-gradient text-black font-bold rounded-lg btn-gold">Save Changes</button>
+        <button type="button" onclick="hideEditClientModal()" class="flex-1 px-4 py-2 bg-gray-700 text-white rounded-lg">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Manage Campaigns Modal -->
+<div id="manageCampaignsModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50">
+  <div class="glass-card rounded-2xl p-8 max-w-2xl w-full mx-4 max-h-[80vh] overflow-y-auto">
+    <h2 class="text-2xl font-bold gold-text mb-4">Assign Campaigns</h2>
+    <p class="text-gray-400 mb-6">Select campaigns to assign to this client. Changes are saved automatically.</p>
+    
+    <div id="campaignCheckboxList" class="space-y-2">
+      <!-- Campaign checkboxes will be populated here -->
+    </div>
+    
+    <div class="mt-6">
+      <button type="button" onclick="hideManageCampaignsModal()" class="w-full px-4 py-2 gold-gradient text-black font-bold rounded-lg btn-gold">Done</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let currentEditClient = null;
+let currentClientForCampaigns = null;
+
+function showCreateClientModal() {
+  document.getElementById('createClientModal').classList.remove('hidden');
+  document.getElementById('createClientModal').classList.add('flex');
+}
+
+function hideCreateClientModal() {
+  document.getElementById('createClientModal').classList.add('hidden');
+  document.getElementById('createClientModal').classList.remove('flex');
+}
+
+function hideEditClientModal() {
+  document.getElementById('editClientModal').classList.add('hidden');
+  document.getElementById('editClientModal').classList.remove('flex');
+  currentEditClient = null;
+}
+
+function hideManageCampaignsModal() {
+  document.getElementById('manageCampaignsModal').classList.add('hidden');
+  document.getElementById('manageCampaignsModal').classList.remove('flex');
+  currentClientForCampaigns = null;
+  location.reload();
+}
+
+document.getElementById('createClientForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const formData = new FormData(e.target);
+  const data = Object.fromEntries(formData);
+  
+  const res = await fetch('/admin/clients/create', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data)
+  });
+  
+  const result = await res.json();
+  alert(result.message);
+  if (result.success) {
+    location.reload();
+  }
+});
+
+document.getElementById('editClientForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  
+  const data = {
+    username: document.getElementById('editUsername').value,
+    email: document.getElementById('editEmail').value,
+    company_name: document.getElementById('editCompanyName').value,
+    active: document.getElementById('editActive').checked ? '1' : '0'
+  };
+  
+  const res = await fetch(`/admin/clients/update/${currentEditClient}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(data)
+  });
+  
+  const result = await res.json();
+  alert(result.message);
+  if (result.success) {
+    location.reload();
+  }
+});
+
+async function editClient(id) {
+  const client = <%= JSON.stringify(clients) %>.find(c => c.id === id);
+  if (!client) return;
+  
+  currentEditClient = id;
+  document.getElementById('editUsername').value = client.username;
+  document.getElementById('editEmail').value = client.email;
+  document.getElementById('editCompanyName').value = client.company_name || '';
+  document.getElementById('editActive').checked = client.active === 1;
+  
+  document.getElementById('editClientModal').classList.remove('hidden');
+  document.getElementById('editClientModal').classList.add('flex');
+}
+
+async function resetPassword(id) {
+  const newPassword = prompt('Enter new password (min 6 characters):');
+  if (!newPassword) return;
+  
+  const res = await fetch(`/admin/clients/reset-password/${id}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ newPassword })
+  });
+  
+  const result = await res.json();
+  alert(result.message);
+}
+
+async function deleteClient(id) {
+  if (!confirm('Are you sure you want to delete this client? This action cannot be undone.')) return;
+  
+  const res = await fetch(`/admin/clients/delete/${id}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' }
+  });
+  
+  const result = await res.json();
+  alert(result.message);
+  if (result.success) location.reload();
+}
+
+async function manageCampaigns(id) {
+  currentClientForCampaigns = id;
+  
+  // Fetch assigned campaigns
+  const res = await fetch(`/admin/clients/campaigns/${id}`);
+  const result = await res.json();
+  
+  const assignedCampaigns = result.success ? result.campaigns : [];
+  const assignedIds = assignedCampaigns.map(c => c.id);
+  
+  // Update campaign list UI
+  const campaignList = document.getElementById('campaignCheckboxList');
+  campaignList.innerHTML = '';
+  
+  const allCampaigns = <%= JSON.stringify(allCampaigns) %>;
+  allCampaigns.forEach(campaign => {
+    const isAssigned = assignedIds.includes(campaign.id);
+    campaignList.innerHTML += `
+      <label class="flex items-center justify-between p-3 bg-gray-800/50 rounded-lg hover:bg-gray-700/50 cursor-pointer transition-colors">
+        <div class="flex items-center gap-3">
+          <input type="checkbox" 
+                 value="${campaign.id}" 
+                 ${isAssigned ? 'checked' : ''} 
+                 class="w-5 h-5 text-red-600 bg-gray-700 border-gray-600 rounded focus:ring-red-500 focus:ring-2"
+                 onchange="toggleCampaign(${id}, ${campaign.id}, this.checked)">
+          <div>
+            <div class="text-white font-medium">${campaign.name}</div>
+            <div class="text-sm ${campaign.status === 'active' ? 'text-green-400' : 'text-gray-400'}">
+              ${campaign.status === 'active' ? '🟢 Active' : campaign.status === 'paused' ? '⏸️ Paused' : '⏹️ Ended'}
+            </div>
+          </div>
+        </div>
+      </label>
+    `;
+  });
+  
+  document.getElementById('manageCampaignsModal').classList.remove('hidden');
+  document.getElementById('manageCampaignsModal').classList.add('flex');
+}
+
+async function toggleCampaign(clientId, campaignId, isChecked) {
+  const endpoint = isChecked ? 'assign-campaign' : 'remove-campaign';
+  
+  const res = await fetch(`/admin/clients/${endpoint}/${clientId}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ campaignId })
+  });
+  
+  const result = await res.json();
+  
+  if (!result.success) {
+    alert(result.message);
+    // Reload to refresh state
+    manageCampaigns(clientId);
+  }
+}
+</script>
+
+<%- include('../../partials/footer') %>

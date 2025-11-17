@@ -1,0 +1,115 @@
+2025-10-31 14:11:04.50
+96eb4520
+User
+node:internal/modules/cjs/loader:1215
+
+2025-10-31 14:11:04.50
+96eb4520
+User
+throw err;
+2025-10-31 14:11:04.50
+96eb4520
+User
+^
+2025-10-31 14:11:04.50
+96eb4520
+User
+2025-10-31 14:11:04.50
+96eb4520
+User
+Error: Cannot find module 'cheerio'
+2025-10-31 14:11:04.50
+96eb4520
+User
+Require stack:
+2025-10-31 14:11:04.50
+96eb4520
+User
+- /home/runner/workspace/src/services/verification.js
+2025-10-31 14:11:04.50
+96eb4520
+User
+- /home/runner/workspace/cron/autoVerification.js
+2025-10-31 14:11:04.50
+96eb4520
+User
+- /home/runner/workspace/web/server.js
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module._resolveFilename (node:internal/modules/cjs/loader:1212:15)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module._load (node:internal/modules/cjs/loader:1043:27)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module.require (node:internal/modules/cjs/loader:1298:19)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at require (node:internal/modules/helpers:182:18)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Object. (/home/runner/workspace/src/services/verification.js:2:17)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module._compile (node:internal/modules/cjs/loader:1529:14)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module._extensions..js (node:internal/modules/cjs/loader:1613:10)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module.load (node:internal/modules/cjs/loader:1275:32)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module._load (node:internal/modules/cjs/loader:1096:12)
+2025-10-31 14:11:04.50
+96eb4520
+User
+at Module.require (node:internal/modules/cjs/loader:1298:19) {
+2025-10-31 14:11:04.50
+96eb4520
+User
+code: 'MODULE_NOT_FOUND',
+2025-10-31 14:11:04.50
+96eb4520
+User
+requireStack: [
+2025-10-31 14:11:04.50
+96eb4520
+User
+'/home/runner/workspace/src/services/verification.js',
+2025-10-31 14:11:04.50
+96eb4520
+User
+'/home/runner/workspace/cron/autoVerification.js',
+2025-10-31 14:11:04.50
+96eb4520
+User
+'/home/runner/workspace/web/server.js'
+2025-10-31 14:11:04.50
+96eb4520
+User
+]
+2025-10-31 14:11:04.50
+96eb4520
+User
+}
+2025-10-31 14:11:04.50
+96eb4520
+User
+2025-10-31 14:11:04.50
+96eb4520
+User
+Node.js v20.19.3
+2025-10-31 14:11:04.52
+96eb4520
+User
+❌ Web server exited with code 1

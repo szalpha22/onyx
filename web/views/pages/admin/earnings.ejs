@@ -1,0 +1,130 @@
+<%- include('../../partials/header', { user }) %>
+
+<%- include('../../partials/admin-nav', { currentPage: 'users' }) %>
+
+<div class="bg-zinc-950 text-gray-100 min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <div class="mb-6">
+      <a href="/admin/users" class="text-[#E31E24] hover:text-[#FF4146] mb-2 inline-block">← Back to Users</a>
+      <h1 class="text-3xl font-bold text-[#E31E24]">User Earnings: <%= targetUser.username %></h1>
+      <p class="text-gray-400">Detailed earnings breakdown and submission history</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+      <div class="bg-zinc-900 rounded-lg p-6">
+        <h3 class="text-sm text-gray-400 mb-2">Current Balance</h3>
+        <p class="text-3xl font-bold text-[#E31E24]">$<%= parseFloat(stats.currentBalance || 0).toFixed(2) %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-6">
+        <h3 class="text-sm text-gray-400 mb-2">Total Earned</h3>
+        <p class="text-3xl font-bold text-green-500">$<%= parseFloat(stats.totalEarned || 0).toFixed(2) %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-6">
+        <h3 class="text-sm text-gray-400 mb-2">Total Paid Out</h3>
+        <p class="text-3xl font-bold text-blue-500">$<%= parseFloat(stats.totalPaidOut || 0).toFixed(2) %></p>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h4 class="text-xs text-gray-400 mb-1">Total Submissions</h4>
+        <p class="text-2xl font-bold"><%= stats.totalSubmissions %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h4 class="text-xs text-gray-400 mb-1">Approved</h4>
+        <p class="text-2xl font-bold text-green-500"><%= stats.approvedSubmissions %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h4 class="text-xs text-gray-400 mb-1">Total Views</h4>
+        <p class="text-2xl font-bold text-blue-500"><%= stats.totalViews.toLocaleString() %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h4 class="text-xs text-gray-400 mb-1">Pending Payouts</h4>
+        <p class="text-2xl font-bold text-yellow-500">$<%= parseFloat(stats.pendingPayouts || 0).toFixed(2) %></p>
+      </div>
+    </div>
+
+    <div class="bg-zinc-900 rounded-lg p-6 mb-6">
+      <h2 class="text-xl font-bold text-[#E31E24] mb-4">Submissions (<%= submissions.length %>)</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full">
+          <thead>
+            <tr class="border-b border-zinc-800">
+              <th class="text-left py-3 px-4">Campaign</th>
+              <th class="text-left py-3 px-4">Platform</th>
+              <th class="text-left py-3 px-4">Views</th>
+              <th class="text-left py-3 px-4">Rate</th>
+              <th class="text-left py-3 px-4">Earned</th>
+              <th class="text-left py-3 px-4">Status</th>
+              <th class="text-left py-3 px-4">Submitted</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% submissions.forEach(sub => { %>
+              <tr class="border-b border-zinc-800 hover:bg-zinc-800/50">
+                <td class="py-3 px-4"><%= sub.campaign_name %></td>
+                <td class="py-3 px-4"><%= sub.platform %></td>
+                <td class="py-3 px-4"><%= (sub.views || 0).toLocaleString() %></td>
+                <td class="py-3 px-4">$<%= sub.rate_per_1k %>/1K</td>
+                <td class="py-3 px-4">
+                  <% if (sub.status === 'approved' && sub.views) { %>
+                    <% 
+                      const minViews = sub.minimum_views || 0;
+                      const earned = sub.views >= minViews ? ((sub.views / 1000) * sub.rate_per_1k) : 0;
+                    %>
+                    $<%= earned.toFixed(2) %>
+                    <% if (sub.views < minViews && minViews > 0) { %>
+                      <span class="text-xs text-gray-500">(min not met)</span>
+                    <% } %>
+                  <% } else { %>
+                    -
+                  <% } %>
+                </td>
+                <td class="py-3 px-4">
+                  <span class="px-2 py-1 rounded text-xs <%= sub.status === 'approved' ? 'bg-green-600' : sub.status === 'pending' ? 'bg-yellow-600' : 'bg-red-600' %>">
+                    <%= sub.status %>
+                  </span>
+                </td>
+                <td class="py-3 px-4 text-sm text-gray-400"><%= new Date(sub.submitted_at).toLocaleDateString() %></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="bg-zinc-900 rounded-lg p-6">
+      <h2 class="text-xl font-bold text-[#E31E24] mb-4">Payout History (<%= payouts.length %>)</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full">
+          <thead>
+            <tr class="border-b border-zinc-800">
+              <th class="text-left py-3 px-4">Amount</th>
+              <th class="text-left py-3 px-4">Method</th>
+              <th class="text-left py-3 px-4">Status</th>
+              <th class="text-left py-3 px-4">Requested</th>
+              <th class="text-left py-3 px-4">Processed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% payouts.forEach(payout => { %>
+              <tr class="border-b border-zinc-800 hover:bg-zinc-800/50">
+                <td class="py-3 px-4 font-bold">$<%= parseFloat(payout.amount || 0).toFixed(2) %></td>
+                <td class="py-3 px-4"><%= payout.payout_method || 'N/A' %></td>
+                <td class="py-3 px-4">
+                  <span class="px-2 py-1 rounded text-xs <%= payout.status === 'approved' ? 'bg-green-600' : payout.status === 'pending' ? 'bg-yellow-600' : 'bg-red-600' %>">
+                    <%= payout.status %>
+                  </span>
+                </td>
+                <td class="py-3 px-4 text-sm text-gray-400"><%= new Date(payout.requested_at).toLocaleString() %></td>
+                <td class="py-3 px-4 text-sm text-gray-400"><%= payout.processed_at ? new Date(payout.processed_at).toLocaleString() : '-' %></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include('../../partials/footer', { user }) %>

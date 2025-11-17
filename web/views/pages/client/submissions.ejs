@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submissions - ClipHub Client Portal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-black text-white min-h-screen">
+
+<!-- Navigation -->
+<nav class="border-b border-gray-800 bg-black/50 backdrop-blur-lg sticky top-0 z-50">
+  <div class="container mx-auto px-4 md:px-6 py-4">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center space-x-3 md:space-x-8">
+        <div class="flex items-center space-x-2 md:space-x-3">
+          <div class="w-8 h-8 md:w-10 md:h-10 gold-gradient rounded-lg flex items-center justify-center">
+            <span class="text-xl md:text-2xl">💼</span>
+          </div>
+          <h1 class="text-sm md:text-xl font-bold gold-text">ClipHub</h1>
+        </div>
+        <div class="hidden md:flex items-center space-x-6">
+          <a href="/client/dashboard" class="text-gray-400 hover:text-white transition-colors">Overview</a>
+          <a href="/client/submissions" class="text-white font-medium border-b-2 border-red-500 pb-1">Submissions</a>
+          <a href="/client/analytics" class="text-gray-400 hover:text-white transition-colors">Analytics</a>
+          <a href="/client/reports" class="text-gray-400 hover:text-white transition-colors">Reports</a>
+        </div>
+      </div>
+      <div class="flex items-center space-x-2">
+        <a href="/client/logout" class="hidden md:block px-6 py-2 bg-red-500/20 hover:bg-red-500 text-red-500 hover:text-white transition-all rounded-lg font-medium">Logout</a>
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-white hover:text-red-500 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden md:hidden fixed inset-0 z-50 bg-black/95 backdrop-blur-lg">
+  <div class="flex flex-col h-full">
+    <div class="flex items-center justify-between p-4 border-b border-gray-800">
+      <h2 class="text-xl font-bold gold-text">Menu</h2>
+      <button id="close-menu-btn" class="p-2 text-white hover:text-red-500 transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+    <div class="flex-1 overflow-y-auto p-6">
+      <div class="space-y-2">
+        <a href="/client/dashboard" class="block px-4 py-3 text-gray-400 hover:text-white hover:bg-gray-800 rounded-lg transition-colors">📊 Overview</a>
+        <a href="/client/submissions" class="block px-4 py-3 text-white font-medium bg-red-500/20 rounded-lg">📤 Submissions</a>
+        <a href="/client/analytics" class="block px-4 py-3 text-gray-400 hover:text-white hover:bg-gray-800 rounded-lg transition-colors">📈 Analytics</a>
+        <a href="/client/reports" class="block px-4 py-3 text-gray-400 hover:text-white hover:bg-gray-800 rounded-lg transition-colors">📄 Reports</a>
+      </div>
+    </div>
+    <div class="p-6 border-t border-gray-800">
+      <a href="/client/logout" class="block w-full px-6 py-3 bg-red-500 text-white text-center font-bold rounded-lg">Logout</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+  const closeMenuBtn = document.getElementById('close-menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  
+  mobileMenuBtn.addEventListener('click', () => {
+    mobileMenu.classList.remove('hidden');
+  });
+  
+  closeMenuBtn.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+  });
+</script>
+
+<div class="container mx-auto px-4 md:px-6 py-6 md:py-12">
+  <!-- Header -->
+  <div class="slide-up mb-8 md:mb-12">
+    <h1 class="text-3xl md:text-5xl font-black mb-2 md:mb-3">
+      <span class="gold-text">📤 Submissions</span>
+    </h1>
+    <p class="text-base md:text-xl text-gray-400">Track all campaign submissions and performance</p>
+  </div>
+
+  <!-- Filters -->
+  <div class="glass-card rounded-xl md:rounded-2xl p-4 md:p-6 mb-6 md:mb-8 slide-up delay-1">
+    <div class="flex flex-wrap gap-2 md:gap-3 mb-4 md:mb-6">
+      <a href="?status=all" class="px-4 md:px-6 py-2 md:py-3 rounded-lg md:rounded-xl text-sm md:text-base font-semibold <%= filter === 'all' ? 'gold-gradient text-black' : 'bg-gray-800 text-gray-300 hover:bg-gray-700' %> transition-all">
+        All
+      </a>
+      <a href="?status=pending" class="px-4 md:px-6 py-2 md:py-3 rounded-lg md:rounded-xl text-sm md:text-base font-semibold <%= filter === 'pending' ? 'gold-gradient text-black' : 'bg-gray-800 text-gray-300 hover:bg-gray-700' %> transition-all">
+        ⏳ Pending
+      </a>
+      <a href="?status=approved" class="px-4 md:px-6 py-2 md:py-3 rounded-lg md:rounded-xl text-sm md:text-base font-semibold <%= filter === 'approved' ? 'gold-gradient text-black' : 'bg-gray-800 text-gray-300 hover:bg-gray-700' %> transition-all">
+        ✅ Approved
+      </a>
+      <a href="?status=rejected" class="px-4 md:px-6 py-2 md:py-3 rounded-lg md:rounded-xl text-sm md:text-base font-semibold <%= filter === 'rejected' ? 'gold-gradient text-black' : 'bg-gray-800 text-gray-300 hover:bg-gray-700' %> transition-all">
+        ❌ Rejected
+      </a>
+    </div>
+
+    <% if (campaigns && campaigns.length > 0) { %>
+      <div class="grid grid-cols-1 gap-3 md:gap-4">
+        <select class="bg-gray-800 border border-gray-700 rounded-lg md:rounded-xl px-4 py-3 text-white text-sm md:text-base" onchange="window.location.href='?campaign=' + this.value + '<%= filters.status ? '&status=' + filters.status : '' %>'">
+          <option value="">All Campaigns</option>
+          <% campaigns.forEach(campaign => { %>
+            <option value="<%= campaign.id %>" <%= filters.campaign == campaign.id ? 'selected' : '' %>><%= campaign.name %></option>
+          <% }) %>
+        </select>
+        
+        <select class="bg-gray-800 border border-gray-700 rounded-lg md:rounded-xl px-4 py-3 text-white text-sm md:text-base" onchange="window.location.href='?platform=' + this.value + '<%= filters.status ? '&status=' + filters.status : '' %>'">
+          <option value="">All Platforms</option>
+          <option value="YouTube" <%= filters.platform === 'YouTube' ? 'selected' : '' %>>YouTube</option>
+          <option value="TikTok" <%= filters.platform === 'TikTok' ? 'selected' : '' %>>TikTok</option>
+          <option value="Instagram" <%= filters.platform === 'Instagram' ? 'selected' : '' %>>Instagram</option>
+          <option value="Twitter" <%= filters.platform === 'Twitter' ? 'selected' : '' %>>Twitter</option>
+        </select>
+
+        <a href="/client/submissions/export<%= '?' + new URLSearchParams(filters).toString() %>" class="px-6 py-3 gold-gradient text-black font-bold rounded-lg md:rounded-xl text-center hover:shadow-lg transition-all flex items-center justify-center space-x-2 text-sm md:text-base">
+          <span>📊</span>
+          <span>Export to Excel</span>
+        </a>
+      </div>
+    <% } %>
+  </div>
+
+  <!-- Submissions List -->
+  <div class="space-y-4">
+    <% if (submissions && submissions.length > 0) { %>
+      <% submissions.forEach((submission, index) => { %>
+        <div class="glass-card rounded-2xl p-6 glow-hover slide-up" style="animation-delay: <%= 0.2 + (index * 0.05) %>s;">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex-1">
+              <div class="flex items-center space-x-3 mb-2">
+                <h3 class="text-xl font-bold"><%= submission.campaign_name %></h3>
+                <% if (submission.status === 'approved') { %>
+                  <span class="px-3 py-1 bg-green-500/20 text-green-400 text-sm font-semibold rounded-lg">✅ Approved</span>
+                <% } else if (submission.status === 'pending') { %>
+                  <span class="px-3 py-1 bg-yellow-500/20 text-yellow-400 text-sm font-semibold rounded-lg">⏳ Pending</span>
+                <% } else if (submission.status === 'rejected') { %>
+                  <span class="px-3 py-1 bg-red-500/20 text-red-400 text-sm font-semibold rounded-lg">❌ Rejected</span>
+                <% } %>
+              </div>
+              
+              <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-3">
+                <div>
+                  <p class="text-xs text-gray-400">Creator</p>
+                  <p class="text-sm font-medium"><%= submission.username %></p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-400">Platform</p>
+                  <p class="text-sm font-medium"><%= submission.platform %></p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-400">Views</p>
+                  <p class="text-sm font-bold gold-text"><%= (submission.views || 0).toLocaleString() %></p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-400">Submitted</p>
+                  <p class="text-sm"><%= new Date(submission.submitted_at).toLocaleDateString() %></p>
+                </div>
+              </div>
+              
+              <a href="<%= submission.video_link %>" target="_blank" class="text-sm text-blue-400 hover:text-blue-300 break-all">
+                <%= submission.video_link %>
+              </a>
+            </div>
+          </div>
+        </div>
+      <% }) %>
+    <% } else { %>
+      <div class="glass-card rounded-2xl p-12 text-center glow-hover">
+        <div class="text-6xl mb-4">📭</div>
+        <h3 class="text-2xl font-bold mb-3">No Submissions Found</h3>
+        <p class="text-gray-400 text-lg">No submissions match your current filters</p>
+      </div>
+    <% } %>
+  </div>
+</div>
+
+</body>
+</html>

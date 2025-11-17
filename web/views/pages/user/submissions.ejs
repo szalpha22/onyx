@@ -1,0 +1,94 @@
+<%- include('../../partials/header', { user }) %>
+
+<div class="bg-zinc-950 text-gray-100 min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <div class="flex justify-between items-center mb-6">
+      <div>
+        <h1 class="text-3xl font-bold text-[#E31E24]">My Submissions</h1>
+        <p class="text-gray-400">Track all your clip submissions and earnings</p>
+      </div>
+      <a href="/user/submit" class="bg-[#E31E24] hover:bg-[#B91419] px-6 py-2 rounded font-semibold">Submit New Clip</a>
+    </div>
+    
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h3 class="text-xs text-gray-400 mb-1">Total Submissions</h3>
+        <p class="text-2xl font-bold"><%= stats.total %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h3 class="text-xs text-gray-400 mb-1">Approved</h3>
+        <p class="text-2xl font-bold text-green-500"><%= stats.approved %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h3 class="text-xs text-gray-400 mb-1">Total Views</h3>
+        <p class="text-2xl font-bold text-blue-500"><%= stats.totalViews.toLocaleString() %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-4">
+        <h3 class="text-xs text-gray-400 mb-1">Total Earned</h3>
+        <p class="text-2xl font-bold text-[#E31E24]">$<%= parseFloat(stats.totalEarned || 0).toFixed(2) %></p>
+      </div>
+    </div>
+    
+    <div class="bg-zinc-900 rounded-lg p-6">
+      <% if (submissions.length > 0) { %>
+        <div class="overflow-x-auto">
+          <table class="w-full">
+            <thead>
+              <tr class="border-b border-zinc-800">
+                <th class="text-left py-3 px-4">Campaign</th>
+                <th class="text-left py-3 px-4">Platform</th>
+                <th class="text-left py-3 px-4">Video Link</th>
+                <th class="text-left py-3 px-4">Views</th>
+                <th class="text-left py-3 px-4">Earned</th>
+                <th class="text-left py-3 px-4">Status</th>
+                <th class="text-left py-3 px-4">Submitted</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% submissions.forEach(sub => { %>
+                <tr class="border-b border-zinc-800 hover:bg-zinc-800/50">
+                  <td class="py-3 px-4">
+                    <div class="font-medium"><%= sub.campaign_name %></div>
+                    <div class="text-xs text-gray-400"><%= sub.campaign_status %></div>
+                  </td>
+                  <td class="py-3 px-4"><%= sub.platform %></td>
+                  <td class="py-3 px-4">
+                    <a href="<%= sub.video_link %>" target="_blank" class="text-[#E31E24] hover:text-[#FF4146] text-sm break-all">View Video</a>
+                  </td>
+                  <td class="py-3 px-4 font-bold"><%= sub.views ? sub.views.toLocaleString() : '-' %></td>
+                  <td class="py-3 px-4 font-bold text-[#E31E24]">
+                    <% if (sub.status === 'approved' && sub.views) { %>
+                      <% 
+                        const minViews = sub.minimum_views || 0;
+                        const earned = sub.views >= minViews ? ((sub.views / 1000) * sub.rate_per_1k) : 0;
+                      %>
+                      $<%= earned.toFixed(2) %>
+                      <% if (sub.views < minViews && minViews > 0) { %>
+                        <span class="text-xs text-gray-500">(min not met)</span>
+                      <% } %>
+                    <% } else { %>
+                      -
+                    <% } %>
+                  </td>
+                  <td class="py-3 px-4">
+                    <span class="px-2 py-1 rounded text-xs <%= sub.status === 'approved' ? 'bg-green-600' : sub.status === 'pending' ? 'bg-yellow-600' : 'bg-red-600' %>">
+                      <%= sub.status %>
+                    </span>
+                  </td>
+                  <td class="py-3 px-4 text-sm text-gray-400"><%= new Date(sub.submitted_at).toLocaleDateString() %></td>
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        </div>
+      <% } else { %>
+        <div class="text-center py-8">
+          <p class="text-gray-400 mb-4">You haven't submitted any clips yet</p>
+          <a href="/user/submit" class="bg-[#E31E24] hover:bg-[#B91419] px-6 py-2 rounded inline-block">Submit Your First Clip</a>
+        </div>
+      <% } %>
+    </div>
+  </div>
+</div>
+
+<%- include('../../partials/footer', { user }) %>

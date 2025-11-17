@@ -1,0 +1,1417 @@
+{
+  "nukeId": "NUKE-1763402087009-GPS8MH8",
+  "timestamp": "2025-11-17T17:54:48.242Z",
+  "executor": {
+    "id": "1009486876329123880",
+    "tag": "szalpha"
+  },
+  "reason": "Idkkkkkkkkk",
+  "channel": {
+    "id": "1427982211516469289",
+    "name": "staff-chat",
+    "type": 0,
+    "topic": null,
+    "nsfw": false,
+    "parentId": "1427426007211839488",
+    "position": 0,
+    "rateLimitPerUser": 0,
+    "permissionOverwrites": [
+      {
+        "id": "1427341802670919730",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427341800296808584",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427341797562253486",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427341795565633618",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427251987820580926",
+        "type": 0,
+        "allow": "0",
+        "deny": "1049600"
+      },
+      {
+        "id": "1427341801584328935",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427341799604617340",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427341798594056232",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      },
+      {
+        "id": "1427341796526133259",
+        "type": 0,
+        "allow": "1049600",
+        "deny": "0"
+      }
+    ]
+  },
+  "messages": [
+    {
+      "id": "1433869549953876038",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1433869549656215653/Screenshot_20251031_212533_Discord.jpg?ex=691cac14&is=691b5a94&hm=2dd071543d8a8a18fea9e38d3a21777d2dfe1f26934f5c786d2c97dc7350ed59&",
+          "name": "Screenshot_20251031_212533_Discord.jpg"
+        }
+      ],
+      "createdTimestamp": 1761931540717,
+      "createdAt": "2025-10-31T17:25:40.717Z"
+    },
+    {
+      "id": "1433869535886184579",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "I tried in almost all but when I type /list it doesnt shows up",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761931537363,
+      "createdAt": "2025-10-31T17:25:37.363Z"
+    },
+    {
+      "id": "1433869396794806384",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Bro I don't know where to do that",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761931504201,
+      "createdAt": "2025-10-31T17:25:04.201Z"
+    },
+    {
+      "id": "1433868828860878953",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Oh ok",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761931368795,
+      "createdAt": "2025-10-31T17:22:48.795Z"
+    },
+    {
+      "id": "1433868282854899773",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "You should be able to use it",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761931238617,
+      "createdAt": "2025-10-31T17:20:38.617Z"
+    },
+    {
+      "id": "1433868244913099015",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Try /listaccounts command",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761931229571,
+      "createdAt": "2025-10-31T17:20:29.571Z"
+    },
+    {
+      "id": "1433854836272533554",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "cuz he has been banned/didn't got paid from a clipping server for view botting so I wanna checkout his page",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761928032702,
+      "createdAt": "2025-10-31T16:27:12.702Z"
+    },
+    {
+      "id": "1433854656542670928",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "btw <@1009486876329123880> do you have the link to speedobruh's pages I wanna check something",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761927989851,
+      "createdAt": "2025-10-31T16:26:29.851Z"
+    },
+    {
+      "id": "1433854543225159771",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "you did crazy work here tbh",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761927962834,
+      "createdAt": "2025-10-31T16:26:02.834Z"
+    },
+    {
+      "id": "1433854513248473098",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "but I saw it now this looks fkn dope bru",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761927955687,
+      "createdAt": "2025-10-31T16:25:55.687Z"
+    },
+    {
+      "id": "1433854458005291133",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Bro sorry I didn't read it that time",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761927942516,
+      "createdAt": "2025-10-31T16:25:42.516Z"
+    },
+    {
+      "id": "1433794118022074378",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Gonna be launching website soon",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913556343,
+      "createdAt": "2025-10-31T12:25:56.343Z"
+    },
+    {
+      "id": "1433794070504935577",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Check it out",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913545014,
+      "createdAt": "2025-10-31T12:25:45.014Z"
+    },
+    {
+      "id": "1433794055212372008",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "https://clipphub.replit.app/",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913541368,
+      "createdAt": "2025-10-31T12:25:41.368Z"
+    },
+    {
+      "id": "1433794013894283324",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "As soon as this finishes",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913531517,
+      "createdAt": "2025-10-31T12:25:31.517Z"
+    },
+    {
+      "id": "1433793992230699008",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Noah is ready to refill 2k$",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913526352,
+      "createdAt": "2025-10-31T12:25:26.352Z"
+    },
+    {
+      "id": "1433793967509602324",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Just waiting for this budget to finish",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913520458,
+      "createdAt": "2025-10-31T12:25:20.458Z"
+    },
+    {
+      "id": "1433793889457803284",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Pretty good",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913501849,
+      "createdAt": "2025-10-31T12:25:01.849Z"
+    },
+    {
+      "id": "1433793176304619560",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Nothing much, how's it going for ya?",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761913331820,
+      "createdAt": "2025-10-31T12:22:11.820Z"
+    },
+    {
+      "id": "1433790028537921536",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Wsg",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761912581334,
+      "createdAt": "2025-10-31T12:09:41.334Z"
+    },
+    {
+      "id": "1433790023668338770",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Yoo",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761912580173,
+      "createdAt": "2025-10-31T12:09:40.173Z"
+    },
+    {
+      "id": "1433721566146986025",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "<@1009486876329123880> You there",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1761896258628,
+      "createdAt": "2025-10-31T07:37:38.628Z"
+    },
+    {
+      "id": "1429386176682528819",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "And i still havent made it mobile friendly",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862621232,
+      "createdAt": "2025-10-19T08:30:21.232Z"
+    },
+    {
+      "id": "1429386063402504332",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "It'll be fixed automatically",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862594224,
+      "createdAt": "2025-10-19T08:29:54.224Z"
+    },
+    {
+      "id": "1429386045975167118",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Ye ye \nIts cuz its text not a logo when we put a proper logo there",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862590069,
+      "createdAt": "2025-10-19T08:29:50.069Z"
+    },
+    {
+      "id": "1429385661277933618",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "just fix that clip paradise logo overlapping on home kinda unaligned RN",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862498350,
+      "createdAt": "2025-10-19T08:28:18.350Z"
+    },
+    {
+      "id": "1429385522836410459",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "and even in 3-5 days can't believe it",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862465343,
+      "createdAt": "2025-10-19T08:27:45.343Z"
+    },
+    {
+      "id": "1429385469468344330",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Bro ngl and won't do overpraise but trust me the UI is genuinely good and the fact that you made this solo is crazy",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862452619,
+      "createdAt": "2025-10-19T08:27:32.619Z"
+    },
+    {
+      "id": "1429383822125957131",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429383821853196390/Screenshot_20251019_122053_Chrome.jpg?ex=691c2c6b&is=691adaeb&hm=6d9aba86ac2f921a9441a28010dfafcd54b3243dec1cb6c024a390ee86b70bf5&",
+          "name": "Screenshot_20251019_122053_Chrome.jpg"
+        }
+      ],
+      "createdTimestamp": 1760862059862,
+      "createdAt": "2025-10-19T08:20:59.862Z"
+    },
+    {
+      "id": "1429383685467144322",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Bot",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760862027280,
+      "createdAt": "2025-10-19T08:20:27.280Z"
+    },
+    {
+      "id": "1429383557071114283",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "For accoint verification",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861996668,
+      "createdAt": "2025-10-19T08:19:56.668Z"
+    },
+    {
+      "id": "1429383539828199424",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Rn its like this",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861992557,
+      "createdAt": "2025-10-19T08:19:52.557Z"
+    },
+    {
+      "id": "1429383532186308698",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429383531917742110/Screenshot_20251019_121936_Discord.jpg?ex=691c2c26&is=691adaa6&hm=1726f779ef53844794fef9675e07f1c7c6f425ddfaed0f842c126c5a3072067a&",
+          "name": "Screenshot_20251019_121936_Discord.jpg"
+        }
+      ],
+      "createdTimestamp": 1760861990735,
+      "createdAt": "2025-10-19T08:19:50.735Z"
+    },
+    {
+      "id": "1429383484945727558",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Oh that sounds cool",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861979472,
+      "createdAt": "2025-10-19T08:19:39.472Z"
+    },
+    {
+      "id": "1429383427760717827",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Automatic account verification and all that",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861965838,
+      "createdAt": "2025-10-19T08:19:25.838Z"
+    },
+    {
+      "id": "1429383409012048013",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Oh I see",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861961368,
+      "createdAt": "2025-10-19T08:19:21.368Z"
+    },
+    {
+      "id": "1429383376535818260",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Like automatic view tracking",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861953625,
+      "createdAt": "2025-10-19T08:19:13.625Z"
+    },
+    {
+      "id": "1429383343232913478",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Doing back end rn",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861945685,
+      "createdAt": "2025-10-19T08:19:05.685Z"
+    },
+    {
+      "id": "1429383330838872085",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Front end finished",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861942730,
+      "createdAt": "2025-10-19T08:19:02.730Z"
+    },
+    {
+      "id": "1429383316246892564",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Na na \nStill didn't finish website",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861939251,
+      "createdAt": "2025-10-19T08:18:59.251Z"
+    },
+    {
+      "id": "1429383208587235388",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Not now you can take a sleep now do it later when waking up again you must be pretty tired bruh",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861913583,
+      "createdAt": "2025-10-19T08:18:33.583Z"
+    },
+    {
+      "id": "1429383097853411418",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Not a line of code\nBut ye gimme like 5 mins",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861887182,
+      "createdAt": "2025-10-19T08:18:07.182Z"
+    },
+    {
+      "id": "1429383053519622144",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "even tho red would't look that good generally yellow and orange goes with clipping websites I've seen but If you can then we can take a look",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861876612,
+      "createdAt": "2025-10-19T08:17:56.612Z"
+    },
+    {
+      "id": "1429382935575920641",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Just for the look can you change the whole accent to red just to see how it looks like is that possible with jus one line of code then I'd want to see it",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861848492,
+      "createdAt": "2025-10-19T08:17:28.492Z"
+    },
+    {
+      "id": "1429382768470655086",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "So the accent color of our brand is gonna be yellow right?",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861808651,
+      "createdAt": "2025-10-19T08:16:48.651Z"
+    },
+    {
+      "id": "1429382700359225375",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Heck yeah this looks dope bruh",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861792412,
+      "createdAt": "2025-10-19T08:16:32.412Z"
+    },
+    {
+      "id": "1429382656876875817",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "you must be prretty good at coding",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861782045,
+      "createdAt": "2025-10-19T08:16:22.045Z"
+    },
+    {
+      "id": "1429382630562074665",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Dude you even added these cool-ass animation",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861775771,
+      "createdAt": "2025-10-19T08:16:15.771Z"
+    },
+    {
+      "id": "1429382365855223870",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "<@1030877596784795700> \nHow's it?",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760861712660,
+      "createdAt": "2025-10-19T08:15:12.660Z"
+    },
+    {
+      "id": "1429380432587264153",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429380432272822382/lv_0_20251019120138.mp4?ex=691c2943&is=691ad7c3&hm=608a7f5ed886f49143132b619e479c5e2e252356e6d98b13c40c67250d7c5121&",
+          "name": "lv_0_20251019120138.mp4"
+        }
+      ],
+      "createdTimestamp": 1760861251733,
+      "createdAt": "2025-10-19T08:07:31.733Z"
+    },
+    {
+      "id": "1429377487619756095",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "of the outcome",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860549598,
+      "createdAt": "2025-10-19T07:55:49.598Z"
+    },
+    {
+      "id": "1429377464089579603",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "like reference",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860543988,
+      "createdAt": "2025-10-19T07:55:43.988Z"
+    },
+    {
+      "id": "1429377420582060122",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "ask him what kind of animated banner he would make",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860533615,
+      "createdAt": "2025-10-19T07:55:33.615Z"
+    },
+    {
+      "id": "1429377383319867502",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Yea that's why",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860524731,
+      "createdAt": "2025-10-19T07:55:24.731Z"
+    },
+    {
+      "id": "1429377344308645958",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "For me rn It is",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860515430,
+      "createdAt": "2025-10-19T07:55:15.430Z"
+    },
+    {
+      "id": "1429377307788968009",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Isn''t that expensive",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860506723,
+      "createdAt": "2025-10-19T07:55:06.723Z"
+    },
+    {
+      "id": "1429377250318356534",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "For animated logo and banner",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860493021,
+      "createdAt": "2025-10-19T07:54:53.021Z"
+    },
+    {
+      "id": "1429377228088803421",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Talked to this logos designer he is charging 35$",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860487721,
+      "createdAt": "2025-10-19T07:54:47.721Z"
+    },
+    {
+      "id": "1429376639938068490",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "means I wanna say is that logo not with words but rather an element like these ones",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860347495,
+      "createdAt": "2025-10-19T07:52:27.495Z"
+    },
+    {
+      "id": "1429376494488129627",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "or this one - https://discord.gg/Vparz5dD",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860312817,
+      "createdAt": "2025-10-19T07:51:52.817Z"
+    },
+    {
+      "id": "1429376440897634405",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "but kinda this style",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860300040,
+      "createdAt": "2025-10-19T07:51:40.040Z"
+    },
+    {
+      "id": "1429376415492735018",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Somthing better than this",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860293983,
+      "createdAt": "2025-10-19T07:51:33.983Z"
+    },
+    {
+      "id": "1429376353962299414",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "https://discord.gg/M5RvRRgg",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860279313,
+      "createdAt": "2025-10-19T07:51:19.313Z"
+    },
+    {
+      "id": "1429376348228681738",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "check this kinda logo wold look good",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860277946,
+      "createdAt": "2025-10-19T07:51:17.946Z"
+    },
+    {
+      "id": "1429376290179252324",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Ye bro thats all i can design",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860264106,
+      "createdAt": "2025-10-19T07:51:04.106Z"
+    },
+    {
+      "id": "1429376252023672942",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Yea totally",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860255009,
+      "createdAt": "2025-10-19T07:50:55.009Z"
+    },
+    {
+      "id": "1429376210047074384",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "The 2nd one is just stupid",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860245001,
+      "createdAt": "2025-10-19T07:50:45.001Z"
+    },
+    {
+      "id": "1429376207815970816",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "something different",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860244469,
+      "createdAt": "2025-10-19T07:50:44.469Z"
+    },
+    {
+      "id": "1429376186202587227",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "No",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860239316,
+      "createdAt": "2025-10-19T07:50:39.316Z"
+    },
+    {
+      "id": "1429376166418190481",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Yes I will but I can't afforrd protein and all that and due to which even If I hit I get no gains bcz I'm skinny",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860234599,
+      "createdAt": "2025-10-19T07:50:34.599Z"
+    },
+    {
+      "id": "1429376109237243985",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Is anything good?",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860220966,
+      "createdAt": "2025-10-19T07:50:20.966Z"
+    },
+    {
+      "id": "1429376105017643041",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "",
+      "embeds": [],
+      "attachments": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429376103604293752/image-2.png?ex=691c253b&is=691ad3bb&hm=6f52f9cc187a85733dba645ab0bd31ea59a034cd27059763d37f235258495b6b&",
+          "name": "image-2.png"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429376104120188979/image-1.png?ex=691c253b&is=691ad3bb&hm=aff50b3ac6d9a3809476fa1769fadec7f16ccc7ef0bdc502df78e24f1f6bbed0&",
+          "name": "image-1.png"
+        },
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429376104950665216/image.png?ex=691c253b&is=691ad3bb&hm=58514b8d5ff1f2e85255462989cbc3a38332d25c200e07dea900560ab3c5143e&",
+          "name": "image.png"
+        }
+      ],
+      "createdTimestamp": 1760860219960,
+      "createdAt": "2025-10-19T07:50:19.960Z"
+    },
+    {
+      "id": "1429376031810388082",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Im Gonna go tonight",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860202506,
+      "createdAt": "2025-10-19T07:50:02.506Z"
+    },
+    {
+      "id": "1429376019093258271",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "when work comes",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860199474,
+      "createdAt": "2025-10-19T07:49:59.474Z"
+    },
+    {
+      "id": "1429376018606461039",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Hit gym man",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860199358,
+      "createdAt": "2025-10-19T07:49:59.358Z"
+    },
+    {
+      "id": "1429375999434555412",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Damn bruh",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860194787,
+      "createdAt": "2025-10-19T07:49:54.787Z"
+    },
+    {
+      "id": "1429375998054371442",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Yeah that happens",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860194458,
+      "createdAt": "2025-10-19T07:49:54.458Z"
+    },
+    {
+      "id": "1429375944845693041",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Same I joined a year ago paid for full year was consistent for first like 6 months and then back at however it all was",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860181772,
+      "createdAt": "2025-10-19T07:49:41.772Z"
+    },
+    {
+      "id": "1429375842018136196",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Haven't hit",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860157256,
+      "createdAt": "2025-10-19T07:49:17.256Z"
+    },
+    {
+      "id": "1429375833390317628",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "From the time I started ClipHub",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860155199,
+      "createdAt": "2025-10-19T07:49:15.199Z"
+    },
+    {
+      "id": "1429375790189121567",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Was full consistent for 5 months\nLike 6 days a week consistent",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860144899,
+      "createdAt": "2025-10-19T07:49:04.899Z"
+    },
+    {
+      "id": "1429375750464864316",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Oh fuck needs update",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860135428,
+      "createdAt": "2025-10-19T07:48:55.428Z"
+    },
+    {
+      "id": "1429375736816341132",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Bro\nI  started gym 5 months ago",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860132174,
+      "createdAt": "2025-10-19T07:48:52.174Z"
+    },
+    {
+      "id": "1429375679467880448",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "and fact is that it's all paid",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860118501,
+      "createdAt": "2025-10-19T07:48:38.501Z"
+    },
+    {
+      "id": "1429375661792956496",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Admin bro 😭",
+      "embeds": [],
+      "attachments": [
+        {
+          "url": "https://cdn.discordapp.com/attachments/1427982211516469289/1429375661398818916/Screenshot_20251019_114820_Discord.jpg?ex=691c24d2&is=691ad352&hm=edf0cd5d6741a70fdc02d2e894545a018b1daf2ae5816ac2c96ca14980724057&",
+          "name": "Screenshot_20251019_114820_Discord.jpg"
+        }
+      ],
+      "createdTimestamp": 1760860114287,
+      "createdAt": "2025-10-19T07:48:34.287Z"
+    },
+    {
+      "id": "1429375656411791390",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "I didn't hit for 5 months",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860113004,
+      "createdAt": "2025-10-19T07:48:33.004Z"
+    },
+    {
+      "id": "1429375621678497824",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "What only",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860104723,
+      "createdAt": "2025-10-19T07:48:24.723Z"
+    },
+    {
+      "id": "1429375493681057812",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Ahhhhh",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860074206,
+      "createdAt": "2025-10-19T07:47:54.206Z"
+    },
+    {
+      "id": "1429375485867196569",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "I didn't even hit gym from 5 days 😭😭",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860072343,
+      "createdAt": "2025-10-19T07:47:52.343Z"
+    },
+    {
+      "id": "1429375411506249728",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "My lazy ass can't handle it",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860054614,
+      "createdAt": "2025-10-19T07:47:34.614Z"
+    },
+    {
+      "id": "1429375381571375215",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "I've got to take inspiration from you",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760860047477,
+      "createdAt": "2025-10-19T07:47:27.477Z"
+    },
+    {
+      "id": "1429375164419670067",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Yessir",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859995704,
+      "createdAt": "2025-10-19T07:46:35.704Z"
+    },
+    {
+      "id": "1429375143146426409",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Ye",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859990632,
+      "createdAt": "2025-10-19T07:46:30.632Z"
+    },
+    {
+      "id": "1429375124997537903",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Gotta grind huh",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859986305,
+      "createdAt": "2025-10-19T07:46:26.305Z"
+    },
+    {
+      "id": "1429375102130065408",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Gotta finish this website and bot",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859980853,
+      "createdAt": "2025-10-19T07:46:20.853Z"
+    },
+    {
+      "id": "1429375077522341990",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Can't sleep rn",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859974986,
+      "createdAt": "2025-10-19T07:46:14.986Z"
+    },
+    {
+      "id": "1429375064905613482",
+      "author": {
+        "id": "1009486876329123880",
+        "tag": "szalpha",
+        "bot": false
+      },
+      "content": "Ye soon \nI'll sleep",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859971978,
+      "createdAt": "2025-10-19T07:46:11.978Z"
+    },
+    {
+      "id": "1429374984517714052",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "I literally starts getting headache If I sleep less than or nearly 5 hours",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859952812,
+      "createdAt": "2025-10-19T07:45:52.812Z"
+    },
+    {
+      "id": "1429374893371297862",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Dude go and take rest asap you need it",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859931081,
+      "createdAt": "2025-10-19T07:45:31.081Z"
+    },
+    {
+      "id": "1429374698994663524",
+      "author": {
+        "id": "1030877596784795700",
+        "tag": "sungjinwoo57",
+        "bot": false
+      },
+      "content": "Your eyes literally adapted to this shii 💀",
+      "embeds": [],
+      "attachments": [],
+      "createdTimestamp": 1760859884738,
+      "createdAt": "2025-10-19T07:44:44.738Z"
+    }
+  ],
+  "dbBackupPath": "C:\\Users\\aakan\\Desktop\\final2\\backups\\nukes\\db-backup-2025-11-17T17-54-48-237Z.db",
+  "messageCount": 100
+}

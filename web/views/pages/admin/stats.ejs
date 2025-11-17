@@ -1,0 +1,120 @@
+<%- include('../../partials/header', { user }) %>
+
+<%- include('../../partials/admin-nav', { currentPage: 'stats' }) %>
+
+<div class="bg-zinc-950 text-gray-100 min-h-screen">
+  <div class="max-w-full mx-auto px-4 py-8">
+    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-3">
+      <h1 class="text-2xl md:text-3xl font-bold text-[#E31E24]">Platform Statistics</h1>
+      <div class="flex flex-wrap gap-2">
+        <a href="/admin/export/campaigns" class="bg-[#E31E24] hover:bg-[#B91419] px-3 md:px-4 py-2 rounded text-xs md:text-sm whitespace-nowrap">Export Campaigns</a>
+        <a href="/admin/export/submissions" class="bg-[#E31E24] hover:bg-[#B91419] px-3 md:px-4 py-2 rounded text-xs md:text-sm whitespace-nowrap">Export Submissions</a>
+      </div>
+    </div>
+    
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-3 md:gap-4 mb-8">
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Users</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]"><%= overallStats.totalUsers.count %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Submissions</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]"><%= overallStats.totalSubmissions.count %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Views</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]"><%= (overallStats.totalViews.total || 0).toLocaleString() %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Campaigns</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]"><%= overallStats.totalCampaigns.count %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Budget</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]">$<%= parseFloat(overallStats.totalBudget.total || 0).toFixed(0) %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Spent</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]">$<%= parseFloat(overallStats.totalBudgetSpent.total || 0).toFixed(2) %></p>
+      </div>
+      <div class="bg-zinc-900 rounded-lg p-3 md:p-4">
+        <h3 class="text-gray-400 text-xs md:text-sm mb-1">Paid</h3>
+        <p class="text-xl md:text-2xl font-bold text-[#E31E24]">$<%= parseFloat(overallStats.totalEarnings.total || 0).toFixed(2) %></p>
+      </div>
+    </div>
+    
+    <div class="bg-zinc-900 rounded-lg p-4 md:p-6 mb-6 overflow-x-auto">
+      <h2 class="text-lg md:text-xl font-bold text-[#E31E24] mb-4">Campaign Performance</h2>
+      <div class="overflow-x-auto -mx-4 md:mx-0">
+      <table class="w-full text-xs md:text-sm min-w-max">
+        <thead>
+          <tr class="border-b border-zinc-800">
+            <th class="text-left py-2 px-2">Campaign</th>
+            <th class="text-left py-2 px-2">Status</th>
+            <th class="text-left py-2 px-2">Members</th>
+            <th class="text-left py-2 px-2">Subs</th>
+            <th class="text-left py-2 px-2">Current Views</th>
+            <th class="text-left py-2 px-2">Projected Views</th>
+            <th class="text-left py-2 px-2">Budget</th>
+            <th class="text-left py-2 px-2">Spent</th>
+            <th class="text-left py-2 px-2">Left</th>
+            <th class="text-left py-2 px-2">%</th>
+            <th class="text-left py-2 px-2">RPM ($/1K)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% campaignStats.forEach(c => { %>
+            <tr class="border-b border-zinc-800 hover:bg-zinc-800">
+              <td class="py-2 px-2"><%= c.name %></td>
+              <td class="py-2 px-2">
+                <span class="px-2 py-1 rounded text-xs <%= c.status === 'active' ? 'bg-green-900 text-green-300' : c.status === 'paused' ? 'bg-yellow-900 text-yellow-300' : 'bg-red-900 text-red-300' %>">
+                  <%= c.status %>
+                </span>
+              </td>
+              <td class="py-2 px-2"><%= c.members %></td>
+              <td class="py-2 px-2"><%= c.approved_submissions %>/<%= c.total_submissions %></td>
+              <td class="py-2 px-2"><%= c.total_views.toLocaleString() %></td>
+              <td class="py-2 px-2 text-blue-400"><%= c.projected_total_views.toLocaleString() %></td>
+              <td class="py-2 px-2">$<%= parseFloat(c.total_budget || 0).toFixed(0) %></td>
+              <td class="py-2 px-2 text-[#E31E24]">$<%= parseFloat(c.budget_spent || 0).toFixed(2) %></td>
+              <td class="py-2 px-2 text-green-400">$<%= parseFloat(c.budget_left || 0).toFixed(2) %></td>
+              <td class="py-2 px-2"><%= c.percent_used.toFixed(1) %>%</td>
+              <td class="py-2 px-2 text-purple-400">$<%= parseFloat(c.rpm || 0).toFixed(2) %>/1K views</td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    
+    <div class="bg-zinc-900 rounded-lg p-4 md:p-6">
+      <h2 class="text-lg md:text-xl font-bold text-[#E31E24] mb-4">Top Users by Views</h2>
+      <div class="overflow-x-auto -mx-4 md:mx-0">
+      <table class="w-full text-xs md:text-sm min-w-max">
+        <thead>
+          <tr class="border-b border-zinc-800">
+            <th class="text-left py-2">Rank</th>
+            <th class="text-left py-2">Username</th>
+            <th class="text-left py-2">Submissions</th>
+            <th class="text-left py-2">Total Views</th>
+            <th class="text-left py-2">Balance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% topUsers.forEach((u, i) => { %>
+            <tr class="border-b border-zinc-800">
+              <td class="py-2 text-[#E31E24] font-bold">#<%= i + 1 %></td>
+              <td class="py-2"><%= u.username %></td>
+              <td class="py-2"><%= u.submissions %></td>
+              <td class="py-2"><%= u.total_views.toLocaleString() %></td>
+              <td class="py-2 text-[#E31E24]">$<%= parseFloat(u.balance || 0).toFixed(2) %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include('../../partials/footer', { user }) %>
